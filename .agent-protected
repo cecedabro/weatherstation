@@ -30,3 +30,7 @@ backend/app/templates/advisor.html
 backend/app/templates/sources.html
 backend/app/templates/source_form.html
 backend/app/templating.py            # navigation (human)
+backend/app/templates/seeds.html     # Seed log pages (human)
+backend/app/templates/seed_form.html
+backend/app/templates/crops.html
+backend/app/data/crops.json          # crop catalogue (human)
